@@ -1,0 +1,21 @@
+body {
+    background-color: #6EAADB;
+    font-family: "Arial", sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 1rem;
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #fff;
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+#resultados {
+    background-color: #e9ecef;
+    min-height: 100px;
+}
